@@ -1,0 +1,9 @@
+{
+  "music.abyss_music": {
+    "sounds": [
+      { "name": "abyssal-extent:music/horizon", "stream": true, "weight": 2 },
+      { "name": "abyssal-extent:music/mc_rq", "stream":  true, "weight": 2 },
+      { "name": "minecraft:music.under_water", "type": "event" }
+    ]
+  }
+}

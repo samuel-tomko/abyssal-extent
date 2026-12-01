@@ -11,6 +11,7 @@ import net.n0vanox.abyssalextent.entity.ModEntities;
 import net.n0vanox.abyssalextent.entity.client.AnglerfishModel;
 import net.n0vanox.abyssalextent.entity.custom.AnglerfishEntity;
 import net.n0vanox.abyssalextent.item.ModItems;
+import net.n0vanox.abyssalextent.sound.ModSounds;
 import net.n0vanox.abyssalextent.worldgen.biome.ModBiomes;
 import net.n0vanox.abyssalextent.worldgen.biome.ModMaterialRules;
 import net.n0vanox.abyssalextent.worldgen.gen.ModWorldGeneration;
@@ -34,6 +35,7 @@ public class AbyssalExtent implements ModInitializer, TerraBlenderApi {
 		ModWorldGeneration.generateModWorldGen();
 
 		ModEntities.registerModEntities();
+		ModSounds.registerSounds();
 
 		FabricDefaultAttributeRegistry.register(ModEntities.ANGLERFISH, AnglerfishEntity.createAttributes());
 	}

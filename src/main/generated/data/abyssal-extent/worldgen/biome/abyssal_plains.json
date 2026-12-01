@@ -1,20 +1,12 @@
 {
   "attributes": {
     "minecraft:audio/background_music": {
-      "creative": {
-        "max_delay": 24000,
-        "min_delay": 12000,
-        "sound": "minecraft:music.creative"
-      },
       "default": {
         "max_delay": 24000,
         "min_delay": 12000,
-        "sound": "minecraft:music.game"
-      },
-      "underwater": {
-        "max_delay": 24000,
-        "min_delay": 12000,
-        "sound": "minecraft:music.under_water"
+        "sound": {
+          "sound_id": "abyssal-extent:music.abyss_music"
+        }
       }
     },
     "minecraft:gameplay/natural_mob_spawns": {

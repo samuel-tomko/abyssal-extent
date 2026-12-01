@@ -1,8 +1,8 @@
 // 26.3	-999999999-01-01T00:00:00	Abyssal Extent/Abyssal Extent Data Provider
 3141616d888478c8d408173d8a2e5513ac9fbc60 data/abyssal-extent/damage_type/spikes.json
 c5dc267d4d2d5b0fee2465c055d98e4a7cfe865b data/abyssal-extent/painting_variant/dustin_brown_water_bottle.json
-3b48bfe45a50b5a27ab18c157f59d3c40f4e6cc6 data/abyssal-extent/worldgen/biome/abyssal_plains.json
-0b9a6baa61b523a96d8a367b0b15c82569b93606 data/abyssal-extent/worldgen/biome/eerie_abyss.json
+353b479a46d8c784e990056a829df2e5a43f1582 data/abyssal-extent/worldgen/biome/abyssal_plains.json
+9e725e4f015c79dcfdbc8cc0dcfa544d01c1c267 data/abyssal-extent/worldgen/biome/eerie_abyss.json
 772973f9f952f1b0eaf1ac447fd214ce3302594f data/abyssal-extent/worldgen/carver/abyss_canyon.json
 5029f790449db7b64ce53ee4ff31d002c0bd41e7 data/abyssal-extent/worldgen/carver/eerie_abyss_canyon.json
 79513e3630a7dd2f9bfce3da64d437694008ac22 data/abyssal-extent/worldgen/feature/sea_mine.json

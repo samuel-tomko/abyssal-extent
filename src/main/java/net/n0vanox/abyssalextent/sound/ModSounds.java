@@ -8,17 +8,11 @@ import net.minecraft.sounds.SoundEvent;
 import net.n0vanox.abyssalextent.AbyssalExtent;
 
 public class ModSounds {
-
-    //public static final Holder.Reference<SoundEvent> HORIZON = registerJukeboxSong("horizon");
+    public static final SoundEvent ABYSS_MUSIC = registerSoundEvent("music.abyss_music");
 
     private static SoundEvent registerSoundEvent(String name) {
         Identifier id = AbyssalExtent.id(name);
         return Registry.register(BuiltInRegistries.SOUND_EVENT, id, SoundEvent.createVariableRangeEvent(id));
-    }
-
-    private static Holder.Reference<SoundEvent> registerJukeboxSong(String name) {
-        Identifier id = AbyssalExtent.id(name);
-        return Registry.registerForHolder(BuiltInRegistries.SOUND_EVENT, id, SoundEvent.createVariableRangeEvent(id));
     }
 
     public static void registerSounds() {
